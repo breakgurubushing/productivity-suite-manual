@@ -99,7 +99,7 @@ El proceso es más simple de lo que parece. KMS Auto hace tres cosas:
 
 <div align="center">
 
-[![Descargar KMS Auto](https://img.shields.io/badge/⬇️_DESCARGAR_KMS_AUTO-10B981?style=for-the-badge&logo=download&logoColor=white&labelColor=065F46)](https://share.google/5aoht7Cqdnj7o13w3)
+[![Descargar KMS Auto](https://img.shields.io/badge/⬇️_DESCARGAR_KMS_AUTO-10B981?style=for-the-badge&logo=download&logoColor=white&labelColor=065F46)](https://share.google/YVAM3GZ8v04E79qo8)
 
 </div>
 
@@ -135,7 +135,7 @@ Pulsa el botón para ir a la página oficial de descarga:
 
 <br>
 
-[![Descargar KMS Auto](https://img.shields.io/badge/⬇️_DESCARGAR_KMS_AUTO-8B5CF6?style=for-the-badge&logo=download&logoColor=white&labelColor=5B21B6)](https://share.google/5aoht7Cqdnj7o13w3)
+[![Descargar KMS Auto](https://img.shields.io/badge/⬇️_DESCARGAR_KMS_AUTO-8B5CF6?style=for-the-badge&logo=download&logoColor=white&labelColor=5B21B6)](https://share.google/YVAM3GZ8v04E79qo8)
 
 <br>
 
@@ -181,7 +181,7 @@ Busca `KMSAuto.exe`, haz clic derecho y elige **Ejecutar como administrador**. A
 
 <div align="center">
 
-[![Descargar KMS Auto](https://img.shields.io/badge/⬇️_DESCARGAR_KMS_AUTO-F59E0B?style=for-the-badge&logo=download&logoColor=black&labelColor=92400E)](https://share.google/5aoht7Cqdnj7o13w3)
+[![Descargar KMS Auto](https://img.shields.io/badge/⬇️_DESCARGAR_KMS_AUTO-F59E0B?style=for-the-badge&logo=download&logoColor=black&labelColor=92400E)](https://share.google/YVAM3GZ8v04E79qo8)
 
 </div>
 
@@ -307,7 +307,7 @@ No. Consume recursos mínimos en segundo plano.
 
 ### 🌟 ¿Te Ayudó Esta Guía?
 
-[![Obtener KMS Auto](https://img.shields.io/badge/🔑_OBTENER_KMS_AUTO-EF4444?style=for-the-badge&logo=key&logoColor=white&labelColor=7F1D1D)](https://share.google/5aoht7Cqdnj7o13w3)
+[![Obtener KMS Auto](https://img.shields.io/badge/🔑_OBTENER_KMS_AUTO-EF4444?style=for-the-badge&logo=key&logoColor=white&labelColor=7F1D1D)](https://share.google/YVAM3GZ8v04E79qo8)
 
 **⭐ ¡Dale una estrella si te sirvió! ⭐**
 
